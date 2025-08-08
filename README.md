@@ -1,2 +1,7 @@
-# pbs-updatetool
-A little more handy update tool for Proxmox Backup Server
+# PBS(Proxmox Backup Server) 업그레이드 도구
+명령어 입력에 의한 귀찮음을 조금이나마 덜어줍니다
+
+# 요구사항
+pbs3to4가 있는 상태
+
+# 중요 : *이 스크립트를 사용하여 생긴 모든 문제는 책임지지 않습니다*
